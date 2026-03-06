@@ -15,7 +15,7 @@ Hedef: Tasarimdan deploy'a kadar tum isi tek yerden takip etmek.
 - [x] Roller net: `ADMIN` ve `STUDENT`.
 - [x] Student sadece atanmis kurslari gorur.
 - [x] Admin sadece `/admin/**` altini kullanir.
-- [x] Video stream Next.js'ten degil, dis provider'dan gelir (MVP: Vimeo URL).
+- [x] Video stream Next.js'ten degil, dis provider'dan gelir (MVP: Bunny Stream).
 - [x] App route yapisi onayli:
 - [x] `/(auth)/login`
 - [x] `/app`
@@ -49,16 +49,16 @@ Hedef: Tasarimdan deploy'a kadar tum isi tek yerden takip etmek.
 - [ ] Spacing/grid tanimla.
 - [ ] Semantic colors tanimla (`success/warning/error/info`).
 - [ ] Radius/shadow/border tokenlarini tanimla.
-- [ ] Component set tamamla: `Button`.
-- [ ] Component set tamamla: `Input`.
+- [x] Component set tamamla: `Button`.
+- [x] Component set tamamla: `Input`.
 - [ ] Component set tamamla: `Form blocks`.
-- [ ] Component set tamamla: `Card`.
-- [ ] Component set tamamla: `Table`.
-- [ ] Component set tamamla: `Modal`.
+- [x] Component set tamamla: `Card`.
+- [x] Component set tamamla: `Table`.
+- [x] Component set tamamla: `Modal`.
 - [ ] Component set tamamla: `Drawer`.
-- [ ] Component set tamamla: `Toast/Alert`.
-- [ ] Component set tamamla: `Progress`.
-- [ ] Component set tamamla: `Video player block`.
+- [x] Component set tamamla: `Toast/Alert`.
+- [x] Component set tamamla: `Progress`.
+- [x] Component set tamamla: `Video player block`.
 - [ ] Tum kritik componentlerde durumlar var: `default/hover/focus/disabled/error`.
 
 ## 4) Wireframe ve HiFi Ekranlar
@@ -90,96 +90,96 @@ Hedef: Tasarimdan deploy'a kadar tum isi tek yerden takip etmek.
 - [ ] HiFi Admin: `AD_Course_Content_Modules`.
 - [ ] HiFi Admin: `AD_Course_Content_Lessons`.
 - [ ] HiFi Admin: `AD_Assignment_Add_Remove`.
-- [ ] Zorunlu state'ler hazir: `loading/empty/error/403/404`.
+- [x] Zorunlu state'ler hazir: `loading/empty/error/403/404`.
 - [ ] Responsive frame'ler hazir: `mobile/tablet/desktop`.
 - [ ] A11y odak sirasi ve keyboard focus kontrol edildi.
 
 ## 5) Teknik Kurulum (Sprint 1 Baslangic)
 
-- [ ] Next.js App Router + TypeScript kurulumu tamam.
-- [ ] Tailwind kurulumu tamam.
-- [ ] shadcn/ui kurulumu tamam.
-- [ ] PostgreSQL ortami hazir (Neon/Supabase/Railway).
-- [ ] Prisma kuruldu.
-- [ ] `prisma/schema.prisma` MVP modelleri ile yazildi.
-- [ ] Migration calisti.
-- [ ] `lib/db.ts` baglanti katmani hazir.
+- [x] Next.js App Router + TypeScript kurulumu tamam.
+- [x] Tailwind kurulumu tamam.
+- [x] shadcn/ui kurulumu tamam.
+- [x] PostgreSQL ortami hazir (Neon/Supabase/Railway).
+- [x] Prisma kuruldu.
+- [x] `prisma/schema.prisma` MVP modelleri ile yazildi.
+- [x] Migration calisti.
+- [x] `lib/db.ts` baglanti katmani hazir.
 
 ## 6) Veri Modeli Checklist (Prisma)
 
-- [ ] `User` modeli tamam.
-- [ ] `Course` modeli tamam.
-- [ ] `Module` modeli tamam.
-- [ ] `Lesson` modeli tamam.
-- [ ] `Enrollment` modeli tamam.
-- [ ] `LessonProgress` modeli tamam.
-- [ ] Unique constraint: `(userId, courseId)` eklendi.
-- [ ] Unique constraint: `(userId, lessonId)` eklendi.
-- [ ] Relasyonlar ve cascade davranislari kontrol edildi.
+- [x] `User` modeli tamam.
+- [x] `Course` modeli tamam.
+- [x] `Module` modeli tamam.
+- [x] `Lesson` modeli tamam.
+- [x] `Enrollment` modeli tamam.
+- [x] `LessonProgress` modeli tamam.
+- [x] Unique constraint: `(userId, courseId)` eklendi.
+- [x] Unique constraint: `(userId, lessonId)` eklendi.
+- [x] Relasyonlar ve cascade davranislari kontrol edildi.
 
 ## 7) Auth ve RBAC
 
-- [ ] Auth.js Credentials provider aktif.
-- [ ] Login formu (`/(auth)/login`) API ile calisiyor.
-- [ ] `session.user.role` alani session'a eklendi.
-- [ ] `/admin/**` route guard aktif (`ADMIN` zorunlu).
-- [ ] `/app/**` login guard aktif.
-- [ ] Student endpointlerinde enrollment kontrolu aktif.
-- [ ] Yetkisiz erisimde 403 davranisi net.
+- [x] Auth.js Credentials provider aktif.
+- [x] Login formu (`/(auth)/login`) API ile calisiyor.
+- [x] `session.user.role` alani session'a eklendi.
+- [x] `/admin/**` route guard aktif (`ADMIN` zorunlu).
+- [x] `/app/**` login guard aktif.
+- [x] Student endpointlerinde enrollment kontrolu aktif.
+- [x] Yetkisiz erisimde 403 davranisi net.
 
 ## 8) Admin API ve Ekranlari
 
-- [ ] `GET /api/admin/users`
-- [ ] `POST /api/admin/users`
-- [ ] `PATCH /api/admin/users/[id]`
-- [ ] `DELETE /api/admin/users/[id]` (opsiyonel/soft delete karari net)
-- [ ] `POST /api/admin/users/[id]/reset-password`
-- [ ] `GET /api/admin/courses`
-- [ ] `POST /api/admin/courses`
-- [ ] `PATCH /api/admin/courses/[id]`
-- [ ] `DELETE /api/admin/courses/[id]`
-- [ ] `POST /api/admin/courses/[courseId]/modules`
-- [ ] `PATCH /api/admin/modules/[moduleId]`
-- [ ] `DELETE /api/admin/modules/[moduleId]`
-- [ ] `POST /api/admin/modules/[moduleId]/lessons`
-- [ ] `PATCH /api/admin/lessons/[lessonId]`
-- [ ] `DELETE /api/admin/lessons/[lessonId]`
-- [ ] `POST /api/admin/assignments`
-- [ ] `DELETE /api/admin/assignments`
-- [ ] Admin dashboard sayfasi calisiyor.
-- [ ] Admin users liste + create + active/passive calisiyor.
-- [ ] Admin user detail + assignment yonetimi calisiyor.
-- [ ] Admin courses liste + create + edit + delete calisiyor.
-- [ ] Admin content sayfasi (module/lesson/order) calisiyor.
-- [ ] Gecici sifre bir kez gosterim UX'i eklendi.
-- [ ] Silme ve reset islemlerinde onay adimi var.
+- [x] `GET /api/admin/users`
+- [x] `POST /api/admin/users`
+- [x] `PATCH /api/admin/users/[id]`
+- [x] `DELETE /api/admin/users/[id]` (opsiyonel/soft delete karari net)
+- [x] `POST /api/admin/users/[id]/reset-password`
+- [x] `GET /api/admin/courses`
+- [x] `POST /api/admin/courses`
+- [x] `PATCH /api/admin/courses/[id]`
+- [x] `DELETE /api/admin/courses/[id]`
+- [x] `POST /api/admin/courses/[courseId]/modules`
+- [x] `PATCH /api/admin/modules/[moduleId]`
+- [x] `DELETE /api/admin/modules/[moduleId]`
+- [x] `POST /api/admin/modules/[moduleId]/lessons`
+- [x] `PATCH /api/admin/lessons/[lessonId]`
+- [x] `DELETE /api/admin/lessons/[lessonId]`
+- [x] `POST /api/admin/assignments`
+- [x] `DELETE /api/admin/assignments`
+- [x] Admin dashboard sayfasi calisiyor.
+- [x] Admin users liste + create + active/passive calisiyor.
+- [x] Admin user detail + assignment yonetimi calisiyor.
+- [x] Admin courses liste + create + edit + delete calisiyor.
+- [x] Admin content sayfasi (module/lesson/order) calisiyor.
+- [x] Gecici sifre bir kez gosterim UX'i eklendi.
+- [x] Silme ve reset islemlerinde onay adimi var.
 
 ## 9) Student API ve Ekranlari
 
-- [ ] `GET /api/app/courses`
-- [ ] `GET /api/app/courses/[courseId]`
-- [ ] `GET /api/app/lessons/[lessonId]`
-- [ ] `POST /api/app/progress`
-- [ ] Student `/app` sayfasi (atanan kurslar + progress) calisiyor.
-- [ ] Student `/app/course/[courseId]` (module/lesson + progress) calisiyor.
-- [ ] Student `/app/lesson/[lessonId]` video sayfasi calisiyor.
-- [ ] "Devam Et" kurali calisiyor.
-- [ ] Student sadece atanmis kurs/lesson goruyor.
+- [x] `GET /api/app/courses`
+- [x] `GET /api/app/courses/[courseId]`
+- [x] `GET /api/app/lessons/[lessonId]`
+- [x] `POST /api/app/progress`
+- [x] Student `/app` sayfasi (atanan kurslar + progress) calisiyor.
+- [x] Student `/app/course/[courseId]` (module/lesson + progress) calisiyor.
+- [x] Student `/app/lesson/[lessonId]` video sayfasi calisiyor.
+- [x] "Devam Et" kurali calisiyor.
+- [x] Student sadece atanmis kurs/lesson goruyor.
 
 ## 10) Video ve Progress Mantigi
 
-- [ ] Lesson `videoUrl` ile embed oynatma calisiyor.
-- [ ] Progress update 10-15 saniyede bir debounced gonderiliyor.
-- [ ] `lastPositionSec` dogru guncelleniyor.
-- [ ] Status gecisleri dogru: `NOT_STARTED -> IN_PROGRESS -> COMPLETED`.
-- [ ] `%90+` izleme veya manuel tamamla ile `COMPLETED` oluyor.
-- [ ] Kurs ilerleme formulu dogru: `completedLessonCount / totalLessonCount`.
+- [x] Lesson `videoUrl` ile embed oynatma calisiyor.
+- [x] Progress update 10-15 saniyede bir debounced gonderiliyor.
+- [x] `lastPositionSec` dogru guncelleniyor.
+- [x] Status gecisleri dogru: `NOT_STARTED -> IN_PROGRESS -> COMPLETED`.
+- [x] `%90+` izleme veya manuel tamamla ile `COMPLETED` oluyor.
+- [x] Kurs ilerleme formulu dogru: `completedLessonCount / totalLessonCount`.
 
 ## 11) Guvenlik ve Operasyon
 
-- [ ] Sifre hash: `argon2`.
+- [x] Sifre hash: `argon2`.
 - [ ] Login endpoint rate limit eklendi.
-- [ ] Input validation (Zod) kritik endpointlerde aktif.
+- [x] Input validation (Zod) kritik endpointlerde aktif.
 - [ ] Hata loglama/izleme minimum seviyede hazir.
 - [ ] DB pooling ayari kontrol edildi.
 - [ ] Env degiskenleri dokumante edildi.
@@ -189,7 +189,7 @@ Hedef: Tasarimdan deploy'a kadar tum isi tek yerden takip etmek.
 - [ ] RBAC testleri: admin/student ayrimi.
 - [ ] Enrollment testleri: atanmamis lesson 403 doner.
 - [ ] Progress testleri: upsert ve status gecisi.
-- [ ] Admin temel CRUD smoke testleri.
+- [x] Admin temel CRUD smoke testleri.
 - [ ] Student temel akis smoke testleri.
 - [ ] Bozuk API cevabi UI hata durumlari test edildi.
 - [ ] Responsive kontrol (mobile/tablet/desktop) yapildi.
@@ -205,12 +205,12 @@ Hedef: Tasarimdan deploy'a kadar tum isi tek yerden takip etmek.
 
 ## 14) Definition of Done (Final Isaretleme)
 
-- [ ] Admin kullanici olusturabiliyor ve sifre resetleyebiliyor.
-- [ ] Admin kurs/module/lesson ekleyebiliyor ve `videoUrl` baglayabiliyor.
-- [ ] Admin kullaniciya kurs atayip kaldirabiliyor.
-- [ ] Student login olup sadece atanmis kurslarini gorebiliyor.
-- [ ] Student kurs icerigini acip video izleyebiliyor.
-- [ ] Student kaldigi yer kaydoluyor ve ilerleme yuzdesi gorulebiliyor.
+- [x] Admin kullanici olusturabiliyor ve sifre resetleyebiliyor.
+- [x] Admin kurs/module/lesson ekleyebiliyor ve `videoUrl` baglayabiliyor.
+- [x] Admin kullaniciya kurs atayip kaldirabiliyor.
+- [x] Student login olup sadece atanmis kurslarini gorebiliyor.
+- [x] Student kurs icerigini acip video izleyebiliyor.
+- [x] Student kaldigi yer kaydoluyor ve ilerleme yuzdesi gorulebiliyor.
 - [ ] Tum yukaridaki maddeler canli ortamda dogrulandi.
 
 ## 15) Haftalik Takip (Opsiyonel)
